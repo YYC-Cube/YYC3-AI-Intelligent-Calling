@@ -163,7 +163,7 @@
     "@types/jest": "^29.5.14",
     "@types/jest-axe": "^3.5.9",
     "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "^22",
+    "@types/node": "^26",
     "@types/socket.io": "^3.0.2",
     "@types/ws": "^8.18.2",
     "@typescript-eslint/eslint-plugin": "^8.76.0",
